@@ -1,0 +1,360 @@
+.task-details-page {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .task-details-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  
+    margin-bottom: 18px;
+  }
+  
+  .task-details-label {
+    color: var(--color-text-secondary);
+  
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .task-back-button {
+    height: 40px;
+  
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  
+    padding: 0 14px;
+  
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+  
+    background-color: var(--color-surface);
+    color: var(--color-text-primary);
+  
+    font-size: 14px;
+    font-weight: 500;
+  
+    cursor: pointer;
+  
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease;
+  }
+  
+  .task-back-button:hover {
+    background-color: var(--color-primary-light);
+    border-color: #cbd9f8;
+    color: var(--color-primary);
+  }
+  
+  .task-details-card {
+    padding: 28px;
+  
+    background-color: var(--color-surface);
+  
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+  
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .task-details-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+  
+    gap: 24px;
+  
+    padding-bottom: 24px;
+  
+    border-bottom: 1px solid var(--color-border);
+  }
+  
+  .task-details-eyebrow {
+    display: block;
+  
+    margin-bottom: 8px;
+  
+    color: var(--color-text-secondary);
+  
+    font-size: 13px;
+    font-weight: 500;
+  }
+  
+  .task-details-card-header h1 {
+    margin: 0;
+  
+    color: var(--color-text-primary);
+  
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+  
+  .task-details-status {
+    flex-shrink: 0;
+  
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  
+    padding: 7px 11px;
+  
+    border-radius: 20px;
+  
+    font-size: 12px;
+    font-weight: 500;
+  }
+  
+  .task-details-status.completed {
+    background-color: #ecfdf3;
+    color: #159447;
+  }
+  
+  .task-details-status.active {
+    background-color: var(--color-primary-light);
+    color: var(--color-primary);
+  }
+  
+  .status-dot {
+    width: 7px;
+    height: 7px;
+  
+    border-radius: 50%;
+  
+    background-color: currentColor;
+  }
+  
+  .task-details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  
+    gap: 14px;
+  
+    padding: 24px 0;
+  }
+  
+  .task-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+  
+    padding: 15px;
+  
+    border: 1px solid var(--color-border);
+    border-radius: 9px;
+  
+    background-color: #fbfcfe;
+  }
+  
+  .task-detail-icon {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    border-radius: 8px;
+  
+    background-color: var(--color-primary-light);
+    color: var(--color-primary);
+  }
+  
+  .task-detail-item div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  
+  .task-detail-item span {
+    color: var(--color-text-secondary);
+  
+    font-size: 12px;
+  }
+  
+  .task-detail-item strong {
+    color: var(--color-text-primary);
+  
+    font-size: 14px;
+    font-weight: 600;
+  }
+  
+  .task-description {
+    padding-top: 4px;
+  }
+  
+  .task-description-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  
+    margin-bottom: 10px;
+  
+    color: var(--color-text-primary);
+  }
+  
+  .task-description-heading h2 {
+    margin: 0;
+  
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  .task-description p {
+    margin: 0;
+  
+    color: var(--color-text-secondary);
+  
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  
+  .task-details-actions {
+    display: flex;
+    justify-content: flex-end;
+  
+    margin-top: 28px;
+  
+    padding-top: 20px;
+  
+    border-top: 1px solid var(--color-border);
+  }
+  
+  .task-delete-button {
+    height: 40px;
+  
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  
+    padding: 0 16px;
+  
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+  
+    background-color: #fffafa;
+    color: #dc2626;
+  
+    font-size: 14px;
+    font-weight: 500;
+  
+    cursor: pointer;
+  
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease;
+  }
+  
+  .task-delete-button:hover {
+    background-color: #fef2f2;
+    border-color: #fca5a5;
+  }
+  
+  .task-delete-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  .task-details-error {
+    min-height: 400px;
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  
+    text-align: center;
+  
+    color: var(--color-text-secondary);
+  }
+  
+  .task-details-error svg {
+    margin-bottom: 14px;
+  
+    color: var(--color-primary);
+  }
+  
+  .task-details-error h2 {
+    margin: 0 0 6px;
+  
+    color: var(--color-text-primary);
+  
+    font-size: 20px;
+  }
+  
+  .task-details-error p {
+    margin: 0;
+  
+    font-size: 14px;
+  }
+  
+  .task-details-error-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  
+    margin-top: 20px;
+  }
+  
+  .task-retry-button {
+    height: 40px;
+  
+    padding: 0 16px;
+  
+    border: none;
+    border-radius: 8px;
+  
+    background-color: var(--color-primary);
+    color: #ffffff;
+  
+    font-size: 14px;
+    font-weight: 500;
+  
+    cursor: pointer;
+  }
+  
+  .task-retry-button:hover {
+    background-color: var(--color-primary-dark);
+  }
+  
+  @media (max-width: 768px) {
+    .task-details-card {
+      padding: 22px;
+    }
+  
+    .task-details-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .task-details-card {
+      padding: 18px;
+    }
+  
+    .task-details-card-header {
+      flex-direction: column;
+    }
+  
+    .task-details-card-header h1 {
+      font-size: 21px;
+    }
+  
+    .task-details-status {
+      align-self: flex-start;
+    }
+  
+    .task-details-actions {
+      justify-content: stretch;
+    }
+  
+    .task-delete-button {
+      width: 100%;
+    }
+  }

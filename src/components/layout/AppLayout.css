@@ -1,0 +1,135 @@
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--color-background);
+  }
+  
+  .app-main {
+    flex: 1;
+    min-width: 0;
+    padding: 32px;
+  }
+  
+  /* mobile Header */
+  
+  .mobile-header {
+    display: none;
+  }
+  
+  /* sidebar Wrapper */
+  
+  .sidebar-wrapper {
+    display: block;
+  }
+  
+  /* mobile */
+  
+  @media (max-width: 480px) {
+    .app-layout {
+      display: block;
+      min-height: 100vh;
+    }
+  
+    .mobile-header {
+      height: 64px;
+  
+      display: flex;
+      align-items: center;
+  
+      gap: 12px;
+  
+      padding: 0 16px;
+  
+      background-color: var(--color-surface);
+      border-bottom: 1px solid var(--color-border);
+  
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+  
+    .mobile-menu-button {
+      width: 40px;
+      height: 40px;
+  
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  
+      border: none;
+      border-radius: 8px;
+  
+      background-color: transparent;
+      color: var(--color-text-primary);
+  
+      cursor: pointer;
+    }
+  
+    .mobile-menu-button:hover {
+      background-color: var(--color-primary-light);
+      color: var(--color-primary);
+    }
+  
+    .mobile-logo {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+  
+      color: var(--color-text-primary);
+  
+      font-size: 18px;
+      font-weight: 700;
+    }
+  
+    .mobile-logo-icon {
+      width: 30px;
+      height: 30px;
+  
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  
+      background-color: var(--color-primary);
+      color: #ffffff;
+  
+      border-radius: 8px;
+  
+      font-size: 11px;
+      font-weight: 700;
+    }
+  
+    /* Sidebar drawer */
+  
+    .sidebar-wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+  
+      width: 245px;
+      height: 100vh;
+  
+      z-index: 200;
+  
+      transform: translateX(-100%);
+      transition: transform 0.25s ease;
+    }
+  
+    .sidebar-wrapper.open {
+      transform: translateX(0);
+    }
+  
+    /* Overlay */
+  
+    .sidebar-overlay {
+      position: fixed;
+      inset: 0;
+  
+      z-index: 150;
+  
+      background-color: rgba(15, 23, 42, 0.45);
+    }
+  
+    .app-main {
+      padding: 20px 16px;
+    }
+  }
